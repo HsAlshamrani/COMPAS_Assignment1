@@ -1,2 +1,19 @@
-# COMPAS_Assignment1
-This repsitory for assignment 1 in RML class ..
+# COMPAS Assignment 1 – Python Implementation
+
+## Purpose of the Analysis
+Hi professor, this assignment reproduces the COMPAS analysis workflow originally implemented in R using Python. The goal is to perform exploratory data analysis, build a logistic regression model, and evaluate fairness metrics.
+
+## Python Libraries Used
+- pandas
+- numpy
+- statsmodels
+- matplotlib
+- seaborn
+
+## Instructions to Reproduce the Results
+1. Open the Jupyter Notebook file (COMPAS_Assignment1_HassanAlshamrani.ipynb)
+2. Run all cells from top to bottom
+3. The results will be generated automatically
+
+Thanks professor .. 
+Hassan Alshamrani 
