@@ -12,7 +12,7 @@ Hi professor, this assignment reproduces the COMPAS analysis workflow originally
 
 ## Instructions to Reproduce the Results
 1. Open the Jupyter Notebook file (COMPAS_Assignment1_HassanAlshamrani.ipynb)
-2. Run all cells from top to bottom
+2.  I run the all cells from top to bottom to be showing .. If the results not showing please run tha all cells
 3. The results will be generated automatically
 
 Thanks professor .. 
